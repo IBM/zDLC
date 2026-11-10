@@ -109,7 +109,19 @@ wget --directory-prefix $ZDLC_MODEL_DIR \
 
 Browse [Hugging Face ONNX models](https://huggingface.co/models?library=onnx) for thousands of community-converted `.onnx` models across many architectures and tasks.
 
-### Option C — Export a PyTorch model to ONNX
+### Option C — Download from onnx-community on Hugging Face
+
+The [`onnx-community`](https://huggingface.co/onnx-community) organisation on Hugging Face publishes ONNX exports of many recent models. For example, MediaPipe selfie segmentation, a 462 KB image-segmentation model with a float32 input of shape `[batch, 3, 144, 256]`:
+
+```bash
+ZDLC_MODEL_NAME=mediapipe_selfie_segmentation_landscape
+wget -O $ZDLC_MODEL_DIR/${ZDLC_MODEL_NAME}.onnx \
+  https://huggingface.co/onnx-community/mediapipe_selfie_segmentation_landscape/resolve/main/onnx/model.onnx
+```
+
+> `onnx-community` repositories typically name the file `onnx/model.onnx`, so use `-O` to save it under the name set in `ZDLC_MODEL_NAME`. Use the full-precision `model.onnx` rather than the `_fp16`, `_int8` or `_q4` variants.
+
+### Option D — Export a PyTorch model to ONNX
 
 If you have a PyTorch model, export it to `.onnx` using `torch.onnx.export`:
 
@@ -145,7 +157,7 @@ ZDLC_MODEL_NAME=my_model
 
 For other frameworks see [ONNX Support Tools](https://onnx.ai/supported-tools.html) for the appropriate converter.
 
-### Option D — Build a custom ONNX model from the ONNX spec
+### Option E — Build a custom ONNX model from the ONNX spec
 
 Construct an `.onnx` model directly using the [ONNX Python API](https://onnx.ai/onnx/api/), without any training framework:
 
