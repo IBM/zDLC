@@ -68,7 +68,7 @@ Determine the desired version of the zdlc image to download from the [IBM Z and 
 Set ZDLC_IMAGE based on the desired IBM zDLC version:
 
 ```
-ZDLC_IMAGE=icr.io/ibmz/zdlc:5.1.1
+ZDLC_IMAGE=icr.io/ibmz/zdlc:5.1.2
 ```
 <br>
 
@@ -570,7 +570,7 @@ will run on NNPA.  This can happen for reasons such as:
 * The operation will run faster on the CPU.
 
 For details on obtaining or specifying the target for device placement see:
-* [Open source device placement documentation](https://github.com/onnx/onnx-mlir/blob/0.5.1.1/docs/JsonConfigFile-NNPA.md) <a id=":device-placement"></a>
+* [Open source device placement documentation](https://github.com/onnx/onnx-mlir/blob/0.5.1.2/docs/JsonConfigFile-NNPA.md) <a id=":device-placement"></a>
 
 ### Examples
 
@@ -741,7 +741,7 @@ docker run --rm -v ${ZDLC_MODEL_DIR}:/workdir:z ${ZDLC_IMAGE} --EmitLib --O3 -ma
 
 * Debug information increases the size of the compiled `.so` file.
 * The debug information can be used with `gdb` and other debugging tools that support DWARF debug format.
-* For detailed information on using debug information for testing and troubleshooting, [Open source testing documentation](https://github.com/onnx/onnx-mlir/blob/0.5.1.1/docs/Testing.md).
+* For detailed information on using debug information for testing and troubleshooting, [Open source testing documentation](https://github.com/onnx/onnx-mlir/blob/0.5.1.2/docs/Testing.md).
 
 
 <br>
@@ -760,8 +760,8 @@ ONNX-MLIR accelerators are not supported by IBM zDLC.
 The following links lists supported operators, operator opset ranges, and any
 operator specific limitations. Operators that are not listed or usage of
 documented limitations are beyond IBM zDLC project scope:
-* [Supported ONNX Operation for CPU](https://github.com/onnx/onnx-mlir/blob/0.5.1.1/docs/SupportedONNXOps-cpu.md) <a id="cpu-ops"></a>
-* [Supported ONNX Operation for IBM Z Integrated Accelerator (NNPA)](https://github.com/onnx/onnx-mlir/blob/0.5.1.1/docs/SupportedONNXOps-NNPA.md) <a id="nnpa-ops"></a>
+* [Supported ONNX Operation for CPU](https://github.com/onnx/onnx-mlir/blob/0.5.1.2/docs/SupportedONNXOps-cpu.md) <a id="cpu-ops"></a>
+* [Supported ONNX Operation for IBM Z Integrated Accelerator (NNPA)](https://github.com/onnx/onnx-mlir/blob/0.5.1.2/docs/SupportedONNXOps-NNPA.md) <a id="nnpa-ops"></a>
 
 
 ## Versioning Policy <a id="versioning"></a>
