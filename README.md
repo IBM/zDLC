@@ -63,7 +63,7 @@ is located at [IBM Z and LinuxONE Container Registry](https://ibm.github.io/ibm-
 <br>
 
 Determine the desired version of the zdlc image to download from the [IBM Z and LinuxOne Container Registry](https://ibm.github.io/ibm-z-oss-hub/main/main.html).
-
+These images are built using the UBI-10.2 version as the base image from zDLC-5.2.0 version onwards.
 
 Set ZDLC_IMAGE based on the desired IBM zDLC version:
 
