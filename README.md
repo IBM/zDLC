@@ -63,7 +63,7 @@ is located at [IBM Z and LinuxONE Container Registry](https://ibm.github.io/ibm-
 <br>
 
 Determine the desired version of the zdlc image to download from the [IBM Z and LinuxOne Container Registry](https://ibm.github.io/ibm-z-oss-hub/main/main.html).
-These images are built using the UBI-10.2 version as the base image from zDLC-5.2.0 version onwards.
+These images are built using the UBI-10.2 version as the base image from zDLC-5.2.0 version onwards. This is a standard OCI container, so it runs on OpenShift on IBM Z. We plan to confirm the exact OpenShift versions when the product releases newer versions, as these base images will change based on the latest UBI image at that time.
 
 Set ZDLC_IMAGE based on the desired IBM zDLC version:
 
